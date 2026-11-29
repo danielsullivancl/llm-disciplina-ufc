@@ -1,0 +1,13 @@
+comparacao,metrica,machine,n_4bit,n_8bit,U,p_value,sig,effect_r,media_a,media_b
+Quantizacao (4-bit vs 8-bit),Latencia (s),desktop,900,900,3501.0,0.0,***,0.991,4.0588,15.5076
+Quantizacao (4-bit vs 8-bit),Throughput (tok/s),desktop,900,900,810000.0,0.0,***,-1.0,80.4971,12.9113
+Quantizacao (4-bit vs 8-bit),RAM pico (MB),desktop,900,900,0.0,0.0,***,1.0,1008.8319,3749.1642
+Quantizacao (4-bit vs 8-bit),VRAM pico (MB),desktop,900,900,0.0,0.0,***,1.0,6254.7104,7465.3962
+RAG (com RAG vs sem RAG),BERTScore F1,desktop,900,900,662784.0,0.0,***,-0.637,0.8582,0.822
+RAG (com RAG vs sem RAG),ROUGE-L F1,desktop,900,900,657128.0,0.0,***,-0.623,0.2548,0.1227
+Quantizacao (4-bit vs 8-bit),Latencia (s),notebook,900,900,15232.0,0.0,***,0.962,15.5235,35.4764
+Quantizacao (4-bit vs 8-bit),Throughput (tok/s),notebook,900,900,810000.0,0.0,***,-1.0,13.6559,5.6971
+Quantizacao (4-bit vs 8-bit),RAM pico (MB),notebook,900,900,0.0,0.0,***,1.0,2468.638,6379.2143
+Quantizacao (4-bit vs 8-bit),VRAM pico (MB),notebook,900,900,809530.0,0.0,***,-0.999,3612.416,3596.4482
+RAG (com RAG vs sem RAG),BERTScore F1,notebook,900,900,666905.0,0.0,***,-0.647,0.8583,0.8219
+RAG (com RAG vs sem RAG),ROUGE-L F1,notebook,900,900,652145.0,0.0,***,-0.61,0.254,0.1232

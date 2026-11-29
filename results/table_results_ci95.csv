@@ -1,0 +1,9 @@
+Máquina,Configuração,n,Lat. (s),Thr.,BERTScore,ROUGE-L
+Desktop,4-bit sem RAG,450,4.01 $\pm$ 0.03,80.86 $\pm$ 0.63,0.822 $\pm$ 0.002,0.122 $\pm$ 0.004
+Desktop,4-bit com RAG,450,4.10 $\pm$ 0.08,80.13 $\pm$ 0.69,0.858 $\pm$ 0.003,0.256 $\pm$ 0.014
+Desktop,8-bit sem RAG,450,15.52 $\pm$ 0.11,13.16 $\pm$ 0.04,0.822 $\pm$ 0.002,0.124 $\pm$ 0.005
+Desktop,8-bit com RAG,450,15.49 $\pm$ 0.30,12.66 $\pm$ 0.07,0.858 $\pm$ 0.003,0.254 $\pm$ 0.015
+Notebook,4-bit sem RAG,450,15.38 $\pm$ 0.12,13.94 $\pm$ 0.03,0.822 $\pm$ 0.002,0.123 $\pm$ 0.004
+Notebook,4-bit com RAG,450,15.67 $\pm$ 0.32,13.37 $\pm$ 0.06,0.858 $\pm$ 0.003,0.251 $\pm$ 0.014
+Notebook,8-bit sem RAG,450,35.66 $\pm$ 0.26,5.78 $\pm$ 0.01,0.822 $\pm$ 0.002,0.124 $\pm$ 0.005
+Notebook,8-bit com RAG,450,35.30 $\pm$ 0.67,5.61 $\pm$ 0.02,0.859 $\pm$ 0.003,0.257 $\pm$ 0.015
